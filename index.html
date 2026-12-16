@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nebula Technologies | New &amp; UK Used iPhones and Special Accessories</title>
+  <meta name="description" content="Nebula Technologies sells new and UK Used iPhones and a curated range of special accessories. Swap your old iPhone and order on WhatsApp.">
+  <link rel="icon" href="assets/icons/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/icons/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#fbfbfd">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#shop">Skip to products</a>
+
+  <header class="header" id="header">
+    <div class="wrap header__in">
+      <a class="brand" href="#top" aria-label="Nebula Technologies home">
+        <img src="assets/logo/logo-nav.png" alt="" width="151" height="36">
+      </a>
+      <nav class="nav" id="nav" aria-label="Shop">
+        <div class="nav__in">
+          <span class="nav__cats" id="nav-cats"></span>
+          <a href="iphones/index.html">Gallery</a>
+          <a href="swap/index.html">Swap</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="header__tools">
+        <button class="tool" id="search-toggle" type="button" aria-label="Search" aria-expanded="false" aria-controls="search-form">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        </button>
+        <button class="tool cart-btn" id="cart-open" type="button" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 8h14l1 13H4z"/><path d="M8.5 8V6.5a3.5 3.5 0 017 0V8"/></svg>
+          <span class="cart-btn__n" id="cart-count" hidden>0</span>
+        </button>
+        <button class="tool" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 8.5h16M4 15.5h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <form class="search" id="search-form" role="search">
+      <label class="sr" for="search">Search iPhones and accessories</label>
+      <input id="search" type="search" placeholder="Search iPhones and accessories" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__knot" id="hero-knot" aria-hidden="true"></div>
+      <div class="wrap hero__in">
+        <div class="hero__copy">
+          <p class="eyebrow">Nebula Technologies</p>
+          <h1>The iPhone you want. The extras that make it yours.</h1>
+          <p class="hero__lead">New and UK Used iPhones, plus a short list of accessories chosen to earn their place. Trade in your old phone and order on WhatsApp.</p>
+          <div class="hero__cta">
+            <a class="btn btn--light" href="#shop" data-filter="new">Shop iPhones</a>
+            <a class="btn btn--ghost" href="swap/index.html">Value my swap</a>
+          </div>
+        </div>
+        <button class="hero__feature" type="button" id="hero-feature" hidden>
+          <span class="hero__tag">
+            <b id="hero-name"></b>
+            <span id="hero-price"></span>
+          </span>
+          <span class="hero__art" id="hero-art"></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="strip" aria-label="Why shop with us">
+      <ul class="wrap strip__in reveal">
+        <li><b>New &amp; UK Used</b><span>Condition stated on every listing</span></li>
+        <li><b>Swap accepted</b><span>Put your old iPhone towards the next</span></li>
+        <li><b>Order on WhatsApp</b><span>Talk to a person before you pay</span></li>
+        <li><b>Delivery or pickup</b><span>Arranged when you confirm your order</span></li>
+      </ul>
+    </section>
+
+    <section class="wrap tiles" aria-label="Featured ranges">
+      <a class="tile tile--feature reveal" href="#shop" data-filter="new" data-tile="new">
+        <span><small>Just in</small><b>New iPhones</b><em>Shop now</em></span>
+        <span class="tile__photo"><img src="assets/images/iphone-duo.jpg" alt="iPhone Duo held open in two hands" width="710" height="462"></span>
+      </a>
+      <a class="tile reveal" href="#shop" data-filter="used" data-tile="used">
+        <span><small>Better value</small><b>UK Used iPhones</b><em>Shop now</em></span>
+        <span class="tile__art" data-art="square3" data-tint="#dcd8cd"></span>
+      </a>
+      <a class="tile reveal" href="#accessories">
+        <span><small>Our edit</small><b>Special Accessories</b><em>Shop now</em></span>
+        <span class="tile__art" data-art="buds" data-tint="#ffffff"></span>
+      </a>
+    </section>
+
+    <div class="band" id="trending-section" hidden>
+      <section class="wrap section" aria-labelledby="trending-title">
+        <div class="section__head reveal">
+          <h2 id="trending-title">Trending now. <span>Worth a closer look.</span></h2>
+          <a class="link" href="#shop" data-filter="all">View all</a>
+        </div>
+        <div class="rail reveal">
+          <div class="grid grid--rail" id="trending" data-rail="trending"></div>
+          <div class="rail__nav" data-rail-nav="trending" hidden><button type="button" data-rail-prev aria-label="Previous products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-rail-next aria-label="More products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="accessories" id="accessories" aria-labelledby="acc-title">
+      <div class="wrap section">
+        <div class="section__head section__head--stack reveal">
+          <h2 id="acc-title">Special accessories. <span>Fewer things, chosen properly.</span></h2>
+        </div>
+        <div class="cats reveal" id="acc-cats"></div>
+        <div class="rail reveal">
+          <div class="grid grid--rail" id="acc-picks" data-rail="picks"></div>
+          <div class="rail__nav" data-rail-nav="picks" hidden><button type="button" data-rail-prev aria-label="Previous products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-rail-next aria-label="More products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="swap" id="swap" aria-labelledby="swap-title" hidden>
+      <div class="wrap swap__in reveal">
+        <div class="swap__copy">
+          <p class="eyebrow">Trade in</p>
+          <h2 id="swap-title">What is your iPhone worth?</h2>
+          <p id="swap-intro"></p>
+        </div>
+        <form class="swap__form" id="swap-form">
+          <label class="swap__field">
+            <span>Your iPhone</span>
+            <select id="swap-from"></select>
+          </label>
+          <div class="swap__field" id="swap-storage-field">
+            <span id="swap-storage-label">Storage</span>
+            <div class="swap__seg" id="swap-storage" role="group" aria-labelledby="swap-storage-label"></div>
+          </div>
+          <p class="swap__out" aria-live="polite">
+            <span>Worth up to</span>
+            <b id="swap-value"></b>
+          </p>
+          <a class="btn btn--full" id="swap-start" href="swap/index.html">Get your exact estimate</a>
+          <p class="swap__meta" id="swap-meta"></p>
+        </form>
+      </div>
+    </section>
+
+    <div class="band"><section class="wrap section" id="shop" aria-labelledby="shop-title">
+      <div class="section__head">
+        <h2 id="shop-title">All products. <span>Find yours.</span></h2>
+        <label class="sort">Sort
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+        </label>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter products"></div>
+      <p class="results" id="results" aria-live="polite"></p>
+      <div class="grid" id="catalog"><p class="empty">Loading products…</p></div>
+    </section></div>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__in reveal">
+        <div>
+          <h2 id="contact-title">Not sure which one? Ask us.</h2>
+          <p>Tell us your budget and what you use your phone for, and we'll point you to the right one.</p>
+          <ul class="contact__details" id="contact-details"></ul>
+        </div>
+        <a class="btn" data-wa-link href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <div class="footer__brand">
+        <img src="assets/logo/logo-full.png" alt="Nebula Technologies, established 2024" width="120" height="118">
+        <p><b>NEBULA TECHNOLOGIES</b><br>New and UK Used iPhones and special accessories. Est. 2024.</p>
+      </div>
+      <nav aria-label="Footer: iPhones">
+        <h3>iPhones</h3>
+        <span id="footer-iphones"></span>
+        <a href="swap/index.html">Swap</a>
+      </nav>
+      <nav aria-label="Footer: accessories">
+        <h3>Accessories</h3>
+        <span id="footer-accessories"></span>
+      </nav>
+      <div>
+        <h3>Talk to us</h3>
+        <a data-wa-link href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <div id="footer-details"></div>
+      </div>
+    </div>
+    <details class="wrap credits" id="photo-credits" hidden>
+      <summary>Photo credits</summary>
+      <ul id="photo-credits-list"></ul>
+    </details>
+    <div class="wrap footer__base">
+      <span>&copy; <span id="year"></span> Nebula Technologies</span>
+      <span>iPhone is a trademark of Apple Inc. Product drawings are illustrative.</span>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="product-modal" aria-labelledby="pm-name">
+    <button class="x" type="button" data-close aria-label="Close">&times;</button>
+    <div class="pm">
+      <div class="pm__media">
+        <div class="pm__art" id="pm-art"></div>
+        <p class="pm__credit" id="pm-credit"></p>
+      </div>
+      <div class="pm__body">
+        <p class="eyebrow" id="pm-cond"></p>
+        <h2 id="pm-name"></h2>
+        <p id="pm-blurb"></p>
+        <ul class="pm__specs" id="pm-specs"></ul>
+        <fieldset class="pm__opts" id="pm-colours-wrap" hidden>
+          <legend>Colour: <span id="pm-colour-name"></span></legend>
+          <div id="pm-colours"></div>
+        </fieldset>
+        <fieldset class="pm__opts" id="pm-opts-wrap">
+          <legend>Choose an option</legend>
+          <div id="pm-opts"></div>
+        </fieldset>
+        <p class="pm__price" id="pm-price"></p>
+        <div class="pm__actions">
+          <button class="btn" id="pm-add" type="button">Add to cart</button>
+          <a class="btn btn--line" id="pm-wa" href="#" target="_blank" rel="noopener">Ask on WhatsApp</a>
+        </div>
+        <p class="note" id="pm-note"></p>
+        <a class="link pm__gallery" id="pm-gallery" href="#" hidden>See all colours and photos</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="drawer" id="cart-drawer" aria-labelledby="cart-title">
+    <div class="drawer__head">
+      <h2 id="cart-title">Your cart</h2>
+      <button class="x x--static" type="button" data-close aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer__lines" id="cart-lines"></div>
+    <div class="drawer__foot" id="cart-foot">
+      <div class="drawer__total"><span>Subtotal</span><b id="cart-total"></b></div>
+      <a class="btn btn--full" id="cart-send" href="#" target="_blank" rel="noopener">Send order on WhatsApp</a>
+      <p class="note">No payment is taken here. We confirm stock, delivery and payment with you on WhatsApp.</p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/swap-engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "nebula-iphone-catalogue",
+  "private": true,
+  "type": "module",
+  "description": "Downloads properly licensed iPhone images into Nebula's own Supabase Storage.",
+  "scripts": {
+    "ingest": "node ingest.mjs",
+    "dry-run": "node ingest.mjs --dry-run",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.118.0",
+    "sharp": "^0.34.0"
+  }
+}

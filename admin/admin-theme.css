@@ -1,0 +1,77 @@
+/* Shop admin: the parts only the admin uses, on top of ../css/workspace.css. */
+
+.side__brand small { letter-spacing: .14em; }
+.lbl-short { display: none; }
+
+/* Product pictures sit on a soft card of their own, in both themes. */
+.row__thumb, .pe-preview, .ii-photo, .bg-stage { background: #f1f0ec; color: #18171c; }
+:root[data-theme="dark"] .row__thumb, :root[data-theme="dark"] .pe-preview, :root[data-theme="dark"] .ii-photo { background: #ecebe6; }
+.row { grid-template-columns: 56px minmax(0, 1fr) auto auto; }
+.row--plain { grid-template-columns: minmax(0, 1fr) auto; }
+.row__thumb { padding: 5px; border-radius: 14px; }
+.row + .row::before { left: 92px; }
+.row--plain + .row--plain::before { left: 20px; }
+.row.is-hidden .row__thumb, .row.is-hidden .row__main { opacity: .45; }
+.row__actions { gap: 0; }
+
+.lead { margin: -8px 0 22px; max-width: 64ch; font-size: 15px; }
+.panel { margin-bottom: 14px; }
+.panel > .muted { margin: 4px 0 16px; }
+.panel .rows { margin-bottom: 14px; border: 1px solid var(--line); border-radius: 16px; box-shadow: none; }
+.panel__head { align-items: flex-start; margin-bottom: 16px; }
+.panel__head .muted { margin-top: 4px; }
+.panel__add { gap: 10px; max-width: 620px; }
+.notice { padding: 22px 24px; background: color-mix(in srgb, var(--orange) 9%, var(--surface)); box-shadow: var(--shadow); }
+.notice h2 { font-family: var(--display); font-size: 26px; font-weight: 400; }
+
+/* Swap estimator */
+.sm-adjust { gap: 12px; margin-bottom: 16px; }
+.sa-numbers { gap: 14px; }
+.sa-formula { padding: 13px 16px; border-radius: 14px; line-height: 1.5; }
+.st-grid { grid-template-columns: minmax(0, 1fr) 320px; gap: 24px; }
+.st-fields { gap: 14px; }
+.st-fields label, .sa-numbers label, .pe-art label { gap: 7px; }
+.st-output { top: 104px; }
+.st-result { font-family: var(--font); font-size: 30px; font-weight: 600; line-height: 1.15; letter-spacing: -.035em; }
+.st-result.is-reject { color: var(--orange); }
+.rates b { font-weight: 600; }
+
+/* Product editor */
+.pe-grid { grid-template-columns: 260px minmax(0, 1fr); gap: 30px; }
+.pe-media { gap: 12px; }
+.pe-preview { padding: 18px; border-radius: 20px; }
+.pe-art input[type="color"] { height: 44px; border-radius: 12px; }
+.opt-row { gap: 8px; margin-bottom: 10px; }
+.pe-fields input[type="file"] { min-height: 44px; padding: 9px 12px; border-radius: 12px; }
+
+/* iPhone images */
+.ii-grid { gap: 18px; }
+.ii-photo { padding: 8px; border-radius: 18px; box-shadow: inset 0 0 0 1px var(--line); transition: transform .3s var(--spring); }
+.ii-card:hover .ii-photo { transform: translateY(-2px); }
+.ii-colour h2 { font-size: 17px; }
+.bg-stage { border-radius: 18px; }
+.bg-seg { border-radius: 980px; padding: 3px; background: var(--fill-2); }
+.bg-seg span { border-radius: 980px; }
+
+/* The big editors get wider side panels on desktop. */
+@media (min-width: 1024px) {
+  #product-dialog, #sq-dialog, #bg-dialog { width: min(980px, calc(100vw - 284px)); }
+}
+
+@media (min-width: 1180px) {
+  .main section > .rows .row__main { grid-template-columns: minmax(240px, 1fr) minmax(0, 1.4fr) minmax(160px, auto); }
+}
+
+@media (max-width: 820px) {
+  .lbl-long { display: none; }
+  .lbl-short { display: inline; }
+  .row { grid-template-columns: 52px minmax(0, 1fr) auto; }
+  .row--plain { grid-template-columns: minmax(0, 1fr) auto; }
+  .row + .row::before { left: 82px; }
+  .row__actions { grid-column: 1 / -1; justify-content: flex-end; margin: -2px -8px -6px 0; }
+  .st-grid { grid-template-columns: minmax(0, 1fr); }
+  .st-output { position: static; }
+  .pe-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .pe-media { grid-template-columns: 120px minmax(0, 1fr); column-gap: 14px; }
+  .lead { margin-top: -6px; }
+}

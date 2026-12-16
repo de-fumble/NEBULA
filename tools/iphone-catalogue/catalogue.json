@@ -1,0 +1,1079 @@
+{
+ "source": "https://support.apple.com/en-us/108044",
+ "source_published": "2026-10-22",
+ "note": "Models and colours as Apple lists them. Update this file when Apple adds a model, then re-run the script.",
+ "models": [
+  {
+   "model_name": "iPhone Duo",
+   "model_slug": "iphone-duo",
+   "generation": "iPhone Duo",
+   "release_year": 2026,
+   "model_numbers": [
+    "A3447",
+    "A3719",
+    "A3721",
+    "A3720"
+   ],
+   "colours": [
+    {
+     "colour_name": "Night Sky",
+     "colour_slug": "night-sky"
+    },
+    {
+     "colour_name": "Star White",
+     "colour_slug": "star-white"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 18 Pro Max",
+   "model_slug": "iphone-18-pro-max",
+   "generation": "iPhone 18",
+   "release_year": 2026,
+   "model_numbers": [
+    "A3473",
+    "A3716",
+    "A3718",
+    "A3717"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Glacier",
+     "colour_slug": "glacier"
+    },
+    {
+     "colour_name": "Burgundy",
+     "colour_slug": "burgundy"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 18 Pro",
+   "model_slug": "iphone-18-pro",
+   "generation": "iPhone 18",
+   "release_year": 2026,
+   "model_numbers": [
+    "A3472",
+    "A3713",
+    "A3715",
+    "A3714"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Glacier",
+     "colour_slug": "glacier"
+    },
+    {
+     "colour_name": "Burgundy",
+     "colour_slug": "burgundy"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 17e",
+   "model_slug": "iphone-17e",
+   "generation": "iPhone 17",
+   "release_year": 2026,
+   "model_numbers": [
+    "A3575",
+    "A3635",
+    "A3634"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "White",
+     "colour_slug": "white"
+    },
+    {
+     "colour_name": "Soft Pink",
+     "colour_slug": "soft-pink"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 17 Pro Max",
+   "model_slug": "iphone-17-pro-max",
+   "generation": "iPhone 17",
+   "release_year": 2025,
+   "model_numbers": [
+    "A3257",
+    "A3525",
+    "A3527",
+    "A3526"
+   ],
+   "colours": [
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Cosmic Orange",
+     "colour_slug": "cosmic-orange"
+    },
+    {
+     "colour_name": "Deep Blue",
+     "colour_slug": "deep-blue"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 17 Pro",
+   "model_slug": "iphone-17-pro",
+   "generation": "iPhone 17",
+   "release_year": 2025,
+   "model_numbers": [
+    "A3256",
+    "A3522",
+    "A3524",
+    "A3523"
+   ],
+   "colours": [
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Cosmic Orange",
+     "colour_slug": "cosmic-orange"
+    },
+    {
+     "colour_name": "Deep Blue",
+     "colour_slug": "deep-blue"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 17",
+   "model_slug": "iphone-17",
+   "generation": "iPhone 17",
+   "release_year": 2025,
+   "model_numbers": [
+    "A3258",
+    "A3519",
+    "A3521",
+    "A3520"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "White",
+     "colour_slug": "white"
+    },
+    {
+     "colour_name": "Mist Blue",
+     "colour_slug": "mist-blue"
+    },
+    {
+     "colour_name": "Sage",
+     "colour_slug": "sage"
+    },
+    {
+     "colour_name": "Lavender",
+     "colour_slug": "lavender"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone Air",
+   "model_slug": "iphone-air",
+   "generation": "iPhone Air",
+   "release_year": 2025,
+   "model_numbers": [
+    "A3260",
+    "A3516",
+    "A3518",
+    "A3517"
+   ],
+   "colours": [
+    {
+     "colour_name": "Space Black",
+     "colour_slug": "space-black"
+    },
+    {
+     "colour_name": "Cloud White",
+     "colour_slug": "cloud-white"
+    },
+    {
+     "colour_name": "Light Gold",
+     "colour_slug": "light-gold"
+    },
+    {
+     "colour_name": "Sky Blue",
+     "colour_slug": "sky-blue"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 16e",
+   "model_slug": "iphone-16e",
+   "generation": "iPhone 16",
+   "release_year": 2025,
+   "model_numbers": [
+    "A3212",
+    "A3408",
+    "A3410",
+    "A3409"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "White",
+     "colour_slug": "white"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 16 Pro Max",
+   "model_slug": "iphone-16-pro-max",
+   "generation": "iPhone 16",
+   "release_year": 2024,
+   "model_numbers": [
+    "A3084",
+    "A3295",
+    "A3297",
+    "A3296"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black Titanium",
+     "colour_slug": "black-titanium"
+    },
+    {
+     "colour_name": "White Titanium",
+     "colour_slug": "white-titanium"
+    },
+    {
+     "colour_name": "Natural Titanium",
+     "colour_slug": "natural-titanium"
+    },
+    {
+     "colour_name": "Desert Titanium",
+     "colour_slug": "desert-titanium"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 16 Pro",
+   "model_slug": "iphone-16-pro",
+   "generation": "iPhone 16",
+   "release_year": 2024,
+   "model_numbers": [
+    "A3083",
+    "A3292",
+    "A3294",
+    "A3293"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black Titanium",
+     "colour_slug": "black-titanium"
+    },
+    {
+     "colour_name": "White Titanium",
+     "colour_slug": "white-titanium"
+    },
+    {
+     "colour_name": "Natural Titanium",
+     "colour_slug": "natural-titanium"
+    },
+    {
+     "colour_name": "Desert Titanium",
+     "colour_slug": "desert-titanium"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 16 Plus",
+   "model_slug": "iphone-16-plus",
+   "generation": "iPhone 16",
+   "release_year": 2024,
+   "model_numbers": [
+    "A3082",
+    "A3289",
+    "A3291",
+    "A3290"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "White",
+     "colour_slug": "white"
+    },
+    {
+     "colour_name": "Pink",
+     "colour_slug": "pink"
+    },
+    {
+     "colour_name": "Teal",
+     "colour_slug": "teal"
+    },
+    {
+     "colour_name": "Ultramarine",
+     "colour_slug": "ultramarine"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 16",
+   "model_slug": "iphone-16",
+   "generation": "iPhone 16",
+   "release_year": 2024,
+   "model_numbers": [
+    "A3081",
+    "A3286",
+    "A3288",
+    "A3287"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "White",
+     "colour_slug": "white"
+    },
+    {
+     "colour_name": "Pink",
+     "colour_slug": "pink"
+    },
+    {
+     "colour_name": "Teal",
+     "colour_slug": "teal"
+    },
+    {
+     "colour_name": "Ultramarine",
+     "colour_slug": "ultramarine"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 15 Pro Max",
+   "model_slug": "iphone-15-pro-max",
+   "generation": "iPhone 15",
+   "release_year": 2023,
+   "model_numbers": [
+    "A2849",
+    "A3105",
+    "A3108",
+    "A3106"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black Titanium",
+     "colour_slug": "black-titanium"
+    },
+    {
+     "colour_name": "White Titanium",
+     "colour_slug": "white-titanium"
+    },
+    {
+     "colour_name": "Blue Titanium",
+     "colour_slug": "blue-titanium"
+    },
+    {
+     "colour_name": "Natural Titanium",
+     "colour_slug": "natural-titanium"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 15 Pro",
+   "model_slug": "iphone-15-pro",
+   "generation": "iPhone 15",
+   "release_year": 2023,
+   "model_numbers": [
+    "A2848",
+    "A3101",
+    "A3104",
+    "A3102"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black Titanium",
+     "colour_slug": "black-titanium"
+    },
+    {
+     "colour_name": "White Titanium",
+     "colour_slug": "white-titanium"
+    },
+    {
+     "colour_name": "Blue Titanium",
+     "colour_slug": "blue-titanium"
+    },
+    {
+     "colour_name": "Natural Titanium",
+     "colour_slug": "natural-titanium"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 15 Plus",
+   "model_slug": "iphone-15-plus",
+   "generation": "iPhone 15",
+   "release_year": 2023,
+   "model_numbers": [
+    "A2847",
+    "A3093",
+    "A3096",
+    "A3094"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "Blue",
+     "colour_slug": "blue"
+    },
+    {
+     "colour_name": "Green",
+     "colour_slug": "green"
+    },
+    {
+     "colour_name": "Yellow",
+     "colour_slug": "yellow"
+    },
+    {
+     "colour_name": "Pink",
+     "colour_slug": "pink"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 15",
+   "model_slug": "iphone-15",
+   "generation": "iPhone 15",
+   "release_year": 2023,
+   "model_numbers": [
+    "A2846",
+    "A3089",
+    "A3092",
+    "A3090"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "Blue",
+     "colour_slug": "blue"
+    },
+    {
+     "colour_name": "Green",
+     "colour_slug": "green"
+    },
+    {
+     "colour_name": "Yellow",
+     "colour_slug": "yellow"
+    },
+    {
+     "colour_name": "Pink",
+     "colour_slug": "pink"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 14 Pro Max",
+   "model_slug": "iphone-14-pro-max",
+   "generation": "iPhone 14",
+   "release_year": 2022,
+   "model_numbers": [
+    "A2651",
+    "A2893",
+    "A2896",
+    "A2895",
+    "A2894"
+   ],
+   "colours": [
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Gold",
+     "colour_slug": "gold"
+    },
+    {
+     "colour_name": "Space Black",
+     "colour_slug": "space-black"
+    },
+    {
+     "colour_name": "Deep Purple",
+     "colour_slug": "deep-purple"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 14 Pro",
+   "model_slug": "iphone-14-pro",
+   "generation": "iPhone 14",
+   "release_year": 2022,
+   "model_numbers": [
+    "A2650",
+    "A2889",
+    "A2892",
+    "A2891",
+    "A2890"
+   ],
+   "colours": [
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Gold",
+     "colour_slug": "gold"
+    },
+    {
+     "colour_name": "Space Black",
+     "colour_slug": "space-black"
+    },
+    {
+     "colour_name": "Deep Purple",
+     "colour_slug": "deep-purple"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 14 Plus",
+   "model_slug": "iphone-14-plus",
+   "generation": "iPhone 14",
+   "release_year": 2022,
+   "model_numbers": [
+    "A2632",
+    "A2885",
+    "A2888",
+    "A2887",
+    "A2886"
+   ],
+   "colours": [
+    {
+     "colour_name": "Midnight",
+     "colour_slug": "midnight"
+    },
+    {
+     "colour_name": "Starlight",
+     "colour_slug": "starlight"
+    },
+    {
+     "colour_name": "(PRODUCT)RED",
+     "colour_slug": "product-red"
+    },
+    {
+     "colour_name": "Blue",
+     "colour_slug": "blue"
+    },
+    {
+     "colour_name": "Purple",
+     "colour_slug": "purple"
+    },
+    {
+     "colour_name": "Yellow",
+     "colour_slug": "yellow"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 14",
+   "model_slug": "iphone-14",
+   "generation": "iPhone 14",
+   "release_year": 2022,
+   "model_numbers": [
+    "A2649",
+    "A2881",
+    "A2884",
+    "A2883",
+    "A2882"
+   ],
+   "colours": [
+    {
+     "colour_name": "Midnight",
+     "colour_slug": "midnight"
+    },
+    {
+     "colour_name": "Starlight",
+     "colour_slug": "starlight"
+    },
+    {
+     "colour_name": "(PRODUCT)RED",
+     "colour_slug": "product-red"
+    },
+    {
+     "colour_name": "Blue",
+     "colour_slug": "blue"
+    },
+    {
+     "colour_name": "Purple",
+     "colour_slug": "purple"
+    },
+    {
+     "colour_name": "Yellow",
+     "colour_slug": "yellow"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone SE (3rd generation)",
+   "model_slug": "iphone-se-3rd-generation",
+   "generation": "iPhone SE",
+   "release_year": 2022,
+   "model_numbers": [
+    "A2595",
+    "A2782",
+    "A2784",
+    "A2785",
+    "A2783"
+   ],
+   "colours": [
+    {
+     "colour_name": "(PRODUCT)RED",
+     "colour_slug": "product-red"
+    },
+    {
+     "colour_name": "Starlight",
+     "colour_slug": "starlight"
+    },
+    {
+     "colour_name": "Midnight",
+     "colour_slug": "midnight"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 13 Pro Max",
+   "model_slug": "iphone-13-pro-max",
+   "generation": "iPhone 13",
+   "release_year": 2021,
+   "model_numbers": [
+    "A2484",
+    "A2641",
+    "A2644",
+    "A2645",
+    "A2643"
+   ],
+   "colours": [
+    {
+     "colour_name": "Graphite",
+     "colour_slug": "graphite"
+    },
+    {
+     "colour_name": "Gold",
+     "colour_slug": "gold"
+    },
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Sierra Blue",
+     "colour_slug": "sierra-blue"
+    },
+    {
+     "colour_name": "Alpine Green",
+     "colour_slug": "alpine-green"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 13 Pro",
+   "model_slug": "iphone-13-pro",
+   "generation": "iPhone 13",
+   "release_year": 2021,
+   "model_numbers": [
+    "A2483",
+    "A2636",
+    "A2639",
+    "A2640",
+    "A2638"
+   ],
+   "colours": [
+    {
+     "colour_name": "Graphite",
+     "colour_slug": "graphite"
+    },
+    {
+     "colour_name": "Gold",
+     "colour_slug": "gold"
+    },
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Sierra Blue",
+     "colour_slug": "sierra-blue"
+    },
+    {
+     "colour_name": "Alpine Green",
+     "colour_slug": "alpine-green"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 13",
+   "model_slug": "iphone-13",
+   "generation": "iPhone 13",
+   "release_year": 2021,
+   "model_numbers": [
+    "A2482",
+    "A2631",
+    "A2634",
+    "A2635",
+    "A2633"
+   ],
+   "colours": [
+    {
+     "colour_name": "(PRODUCT)RED",
+     "colour_slug": "product-red"
+    },
+    {
+     "colour_name": "Starlight",
+     "colour_slug": "starlight"
+    },
+    {
+     "colour_name": "Midnight",
+     "colour_slug": "midnight"
+    },
+    {
+     "colour_name": "Blue",
+     "colour_slug": "blue"
+    },
+    {
+     "colour_name": "Pink",
+     "colour_slug": "pink"
+    },
+    {
+     "colour_name": "Green",
+     "colour_slug": "green"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 13 mini",
+   "model_slug": "iphone-13-mini",
+   "generation": "iPhone 13",
+   "release_year": 2021,
+   "model_numbers": [
+    "A2481",
+    "A2626",
+    "A2629",
+    "A2630",
+    "A2628"
+   ],
+   "colours": [
+    {
+     "colour_name": "(PRODUCT)RED",
+     "colour_slug": "product-red"
+    },
+    {
+     "colour_name": "Starlight",
+     "colour_slug": "starlight"
+    },
+    {
+     "colour_name": "Midnight",
+     "colour_slug": "midnight"
+    },
+    {
+     "colour_name": "Blue",
+     "colour_slug": "blue"
+    },
+    {
+     "colour_name": "Pink",
+     "colour_slug": "pink"
+    },
+    {
+     "colour_name": "Green",
+     "colour_slug": "green"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 12 Pro Max",
+   "model_slug": "iphone-12-pro-max",
+   "generation": "iPhone 12",
+   "release_year": 2020,
+   "model_numbers": [
+    "A2342",
+    "A2410",
+    "A2412",
+    "A2411"
+   ],
+   "colours": [
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Graphite",
+     "colour_slug": "graphite"
+    },
+    {
+     "colour_name": "Gold",
+     "colour_slug": "gold"
+    },
+    {
+     "colour_name": "Pacific Blue",
+     "colour_slug": "pacific-blue"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 12 Pro",
+   "model_slug": "iphone-12-pro",
+   "generation": "iPhone 12",
+   "release_year": 2020,
+   "model_numbers": [
+    "A2341",
+    "A2406",
+    "A2408",
+    "A2407"
+   ],
+   "colours": [
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Graphite",
+     "colour_slug": "graphite"
+    },
+    {
+     "colour_name": "Gold",
+     "colour_slug": "gold"
+    },
+    {
+     "colour_name": "Pacific Blue",
+     "colour_slug": "pacific-blue"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 12",
+   "model_slug": "iphone-12",
+   "generation": "iPhone 12",
+   "release_year": 2020,
+   "model_numbers": [
+    "A2172",
+    "A2402",
+    "A2404",
+    "A2403"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "White",
+     "colour_slug": "white"
+    },
+    {
+     "colour_name": "(PRODUCT)RED",
+     "colour_slug": "product-red"
+    },
+    {
+     "colour_name": "Green",
+     "colour_slug": "green"
+    },
+    {
+     "colour_name": "Blue",
+     "colour_slug": "blue"
+    },
+    {
+     "colour_name": "Purple",
+     "colour_slug": "purple"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 12 mini",
+   "model_slug": "iphone-12-mini",
+   "generation": "iPhone 12",
+   "release_year": 2020,
+   "model_numbers": [
+    "A2176",
+    "A2398",
+    "A2400",
+    "A2399"
+   ],
+   "colours": [
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "White",
+     "colour_slug": "white"
+    },
+    {
+     "colour_name": "(PRODUCT)RED",
+     "colour_slug": "product-red"
+    },
+    {
+     "colour_name": "Green",
+     "colour_slug": "green"
+    },
+    {
+     "colour_name": "Blue",
+     "colour_slug": "blue"
+    },
+    {
+     "colour_name": "Purple",
+     "colour_slug": "purple"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone SE (2nd generation)",
+   "model_slug": "iphone-se-2nd-generation",
+   "generation": "iPhone SE",
+   "release_year": 2020,
+   "model_numbers": [
+    "A2275",
+    "A2298",
+    "A2296"
+   ],
+   "colours": [
+    {
+     "colour_name": "White",
+     "colour_slug": "white"
+    },
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "(PRODUCT)RED",
+     "colour_slug": "product-red"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 11 Pro Max",
+   "model_slug": "iphone-11-pro-max",
+   "generation": "iPhone 11",
+   "release_year": 2019,
+   "model_numbers": [
+    "A2161",
+    "A2220",
+    "A2218"
+   ],
+   "colours": [
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Space Gray",
+     "colour_slug": "space-gray"
+    },
+    {
+     "colour_name": "Gold",
+     "colour_slug": "gold"
+    },
+    {
+     "colour_name": "Midnight Green",
+     "colour_slug": "midnight-green"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 11 Pro",
+   "model_slug": "iphone-11-pro",
+   "generation": "iPhone 11",
+   "release_year": 2019,
+   "model_numbers": [
+    "A2160",
+    "A2217",
+    "A2215"
+   ],
+   "colours": [
+    {
+     "colour_name": "Silver",
+     "colour_slug": "silver"
+    },
+    {
+     "colour_name": "Space Gray",
+     "colour_slug": "space-gray"
+    },
+    {
+     "colour_name": "Gold",
+     "colour_slug": "gold"
+    },
+    {
+     "colour_name": "Midnight Green",
+     "colour_slug": "midnight-green"
+    }
+   ]
+  },
+  {
+   "model_name": "iPhone 11",
+   "model_slug": "iphone-11",
+   "generation": "iPhone 11",
+   "release_year": 2019,
+   "model_numbers": [
+    "A2111",
+    "A2223",
+    "A2221"
+   ],
+   "colours": [
+    {
+     "colour_name": "Purple",
+     "colour_slug": "purple"
+    },
+    {
+     "colour_name": "Green",
+     "colour_slug": "green"
+    },
+    {
+     "colour_name": "Yellow",
+     "colour_slug": "yellow"
+    },
+    {
+     "colour_name": "Black",
+     "colour_slug": "black"
+    },
+    {
+     "colour_name": "White",
+     "colour_slug": "white"
+    },
+    {
+     "colour_name": "(PRODUCT)RED",
+     "colour_slug": "product-red"
+    }
+   ]
+  }
+ ]
+}

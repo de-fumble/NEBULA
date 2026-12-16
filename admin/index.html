@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0b0e" media="(prefers-color-scheme: dark)">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin | Nebula Technologies</title>
+  <link rel="icon" href="../assets/icons/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../assets/icons/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="../css/workspace.css">
+  <link rel="stylesheet" href="admin-theme.css">
+  <script>try { if (localStorage.getItem("nebula-admin-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}</script>
+</head>
+<body>
+
+  <div class="boot" id="boot"><img class="logo-ink" src="../assets/logo/logo-mark.png" alt="Loading" width="72" height="69"></div>
+
+  <!-- Sign in -->
+  <main class="login" id="login-view" hidden>
+    <div class="login__knot" id="login-knot" aria-hidden="true"></div>
+    <form class="login__box" id="login-form">
+      <div class="login__head">
+        <img class="logo-ink" src="../assets/logo/logo-full.png" alt="" width="170" height="167">
+        <div>
+          <h1 class="sr">Nebula admin</h1>
+          <p class="muted small">Sign in to manage your shop</p>
+        </div>
+      </div>
+      <label>Email
+        <input id="login-email" type="email" autocomplete="username" required>
+      </label>
+      <label>Password
+        <input id="login-password" type="password" autocomplete="current-password" required>
+      </label>
+      <p class="error" id="login-error" role="alert" hidden></p>
+      <button class="btn" id="login-submit" type="submit">Sign in</button>
+    </form>
+  </main>
+
+  <!-- Dashboard -->
+  <div class="app" id="app-view" hidden>
+    <aside class="side">
+      <a class="side__brand" href="../index.html">
+        <img class="logo-ink" src="../assets/logo/logo-nav.png" alt="Nebula" width="151" height="36">
+        <small>Admin</small>
+      </a>
+      <nav class="side__nav" aria-label="Dashboard">
+        <button type="button" data-view="products" class="is-on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 5.5h3"/></svg><span class="lbl-long">Products</span><span class="lbl-short">Products</span></button>
+        <button type="button" data-view="sections"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3.5" width="18" height="7.5" rx="2"/><rect x="3" y="14" width="7.5" height="6.5" rx="2"/><rect x="13.5" y="14" width="7.5" height="6.5" rx="2"/></svg><span class="lbl-long">Homepage sections</span><span class="lbl-short">Homepage</span></button>
+        <button type="button" data-view="categories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 7a2 2 0 012-2h4l2 2.5h7a2 2 0 012 2V18a2 2 0 01-2 2h-13a2 2 0 01-2-2z"/></svg><span class="lbl-long">Categories</span><span class="lbl-short">Categories</span></button>
+        <button type="button" data-view="swap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/></svg><span class="lbl-long">Swap estimator</span><span class="lbl-short">Swap</span></button>
+        <button type="button" data-view="images"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="M21 15.5l-5-5-9 9"/></svg><span class="lbl-long">iPhone images</span><span class="lbl-short">Images</span></button>
+      </nav>
+      <div class="side__foot">
+        <a class="side__shop" href="../books/index.html">Books
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 16L18 6M9 6h9v9"/></svg>
+        </a>
+        <a class="side__shop" href="../index.html" target="_blank" rel="noopener">View shop
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 16L18 6M9 6h9v9"/></svg>
+        </a>
+        <div class="side__user">
+          <span class="avatar" id="avatar" aria-hidden="true"></span>
+          <small id="who"></small>
+          <button type="button" id="theme-toggle" aria-label="Dark mode" title="Dark mode" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z"/></svg>
+          </button>
+          <button type="button" id="sign-out" aria-label="Sign out" title="Sign out">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 4h4a2 2 0 012 2v12a2 2 0 01-2 2h-4M10 8l-4 4 4 4M6 12h10"/></svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <!-- Products -->
+      <section id="view-products">
+        <header class="bar">
+          <div><p class="eyebrow">Catalogue</p><h1>Products</h1></div>
+          <button class="btn" type="button" id="product-new">Add product</button>
+        </header>
+        <div class="stats" id="stats"></div>
+        <div class="tools">
+          <label class="sr" for="product-search">Search products</label>
+          <input id="product-search" type="search" placeholder="Search products">
+          <label class="sr" for="product-category">Filter by category</label>
+          <select id="product-category"></select>
+          <span class="muted" id="product-count"></span>
+        </div>
+        <div class="rows" id="product-rows"></div>
+      </section>
+
+      <!-- Sections -->
+      <section id="view-sections" hidden>
+        <header class="bar"><div><p class="eyebrow">Shop front</p><h1>Homepage sections</h1></div></header>
+        <p class="muted lead">Choose which products appear in each part of the homepage. Changes go live as soon as you make them.</p>
+        <div class="panel">
+          <h2>Hero product</h2>
+          <p class="muted">The large product at the top of the homepage.</p>
+          <label class="sr" for="hero-select">Hero product</label>
+          <select id="hero-select"></select>
+        </div>
+        <div class="panel" id="trending-panel"></div>
+        <div class="panel" id="picks-panel"></div>
+      </section>
+
+      <!-- Categories -->
+      <section id="view-categories" hidden>
+        <header class="bar">
+          <div><p class="eyebrow">Structure</p><h1>Categories</h1></div>
+          <button class="btn" type="button" id="category-new">Add category</button>
+        </header>
+        <p class="muted lead">Categories appear in the shop's menu, filters and footer, in this order.</p>
+        <div class="rows" id="category-rows"></div>
+      </section>
+
+      <!-- Swap estimator -->
+      <section id="view-swap" hidden>
+        <header class="bar">
+          <div><p class="eyebrow">Trade-ins</p><h1>Swap estimator</h1></div>
+          <a class="btn btn--line" href="../swap/index.html" target="_blank" rel="noopener">Open swap page</a>
+        </header>
+
+        <div class="notice" id="swap-missing" hidden>
+          <h2>One setup step left</h2>
+          <p class="muted">Paste <b>supabase/swap.sql</b> into Supabase &gt; SQL Editor and press Run, then refresh this page. Your rates and questions will appear here.</p>
+        </div>
+
+        <div id="swap-panels" hidden>
+          <div class="panel" id="st-panel">
+            <h2>Test the calculation</h2>
+            <p class="muted">Try any combination of answers. This uses the rules below, including changes you haven't saved yet. Customers aren't affected.</p>
+            <div class="st-grid">
+              <div class="st-fields" id="st-fields"></div>
+              <div class="st-output" id="st-output" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel__head">
+              <div><h2>Phones and rates</h2><p class="muted">The starting value of each phone, before the answers below change it. <span id="sm-count"></span>.</p></div>
+              <button class="btn btn--line" type="button" id="sm-new">Add phone</button>
+            </div>
+            <div class="sm-adjust">
+              <label for="sm-adjust">Move all rates by</label>
+              <span class="opt-unit"><input id="sm-adjust" type="number" step="any" placeholder="e.g. 5 or -5"><span>%</span></span>
+              <button class="btn btn--line btn--small" type="button" id="sm-adjust-go">Apply to all phones</button>
+            </div>
+            <div class="rows" id="sm-rows"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel__head">
+              <div><h2>Condition questions</h2><p class="muted">What customers are asked, and how much each answer removes from or adds to the price. Use + to add an answer.</p></div>
+              <button class="btn btn--line" type="button" id="sq-new">Add question</button>
+            </div>
+            <div class="rows" id="sq-rows"></div>
+          </div>
+
+          <form id="sa-form" novalidate>
+            <div class="panel pe-fields">
+              <div><h2>Calculation rules</h2><p class="muted">How the answers combine into the figure customers see.</p></div>
+              <label>When more than one percentage applies
+                <select id="sa-mode">
+                  <option value="compound">Take each from what's left (recommended)</option>
+                  <option value="add">Add them up, then take the total from the rate</option>
+                </select>
+              </label>
+              <div class="sa-numbers">
+                <label>Estimate range
+                  <span class="opt-unit"><input id="sa-spread" type="number" min="0" max="50" step="any"><span>%</span></span>
+                </label>
+                <label>Round down to nearest
+                  <span class="opt-price"><span>&#8358;</span><input id="sa-round" type="number" min="1" step="1"></span>
+                </label>
+                <label>Minimum value
+                  <span class="opt-price"><span>&#8358;</span><input id="sa-min" type="number" min="0" step="1"></span>
+                </label>
+              </div>
+              <p class="sa-formula" id="sa-formula"></p>
+              <label class="check"><input id="sa-breakdown" type="checkbox"> Show customers how their value was worked out</label>
+            </div>
+
+            <div class="panel pe-fields">
+              <div><h2>Swap page</h2><p class="muted">The wording on the swap page and the homepage section.</p></div>
+              <label class="check"><input id="sa-enabled" type="checkbox"> Swap estimator is open to customers</label>
+              <label>Headline
+                <input id="sa-headline" type="text" maxlength="120">
+              </label>
+              <label>Introduction
+                <textarea id="sa-intro" rows="2"></textarea>
+              </label>
+              <label>Note under the estimate
+                <textarea id="sa-disclaimer" rows="2"></textarea>
+              </label>
+              <label>Message when you can't accept a phone
+                <textarea id="sa-reject" rows="2"></textarea>
+              </label>
+              <p class="error" id="sa-error" role="alert" hidden></p>
+              <div><button class="btn" id="sa-save" type="submit">Save page and rules</button></div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- iPhone images -->
+      <section id="view-images" hidden>
+        <header class="bar">
+          <div><p class="eyebrow">Catalogue</p><h1>iPhone images</h1></div>
+          <a class="btn btn--line" href="../iphones/index.html" target="_blank" rel="noopener">Open gallery</a>
+        </header>
+
+        <div class="notice" id="ii-missing" hidden>
+          <h2>One setup step left</h2>
+          <p class="muted">Paste <b>supabase/iphone-catalogue.sql</b> into Supabase &gt; SQL Editor and press Run, then refresh this page.</p>
+        </div>
+
+        <div id="ii-panels" hidden>
+          <div class="stats stats--two" id="ii-stats"></div>
+          <div class="tools">
+            <label class="sr" for="ii-model">iPhone model</label>
+            <select id="ii-model"></select>
+            <label class="check"><input id="ii-only-review" type="checkbox"> Only show photos waiting for review</label>
+          </div>
+          <div id="ii-colours"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Product editor -->
+  <dialog class="sheet" id="product-dialog" aria-labelledby="pe-title">
+    <form id="product-form" novalidate>
+      <header class="sheet__head">
+        <h2 id="pe-title">Edit product</h2>
+        <button class="x" type="button" data-cancel aria-label="Close">&times;</button>
+      </header>
+      <div class="sheet__body">
+        <div class="pe-grid">
+          <div class="pe-media">
+            <div class="pe-preview" id="pe-preview"></div>
+            <label class="btn btn--line btn--small file">
+              <span id="pe-photo-label">Upload photo</span>
+              <input id="pe-photo" type="file" accept="image/jpeg,image/png,image/webp">
+            </label>
+            <button class="link" type="button" id="pe-photo-remove" hidden>Remove photo</button>
+            <p class="muted small">JPEG, PNG or WebP, up to 5MB. Square photos on a plain background look best.</p>
+            <div class="pe-art" id="pe-art-fields">
+              <label>Drawing
+                <select id="pe-art"></select>
+              </label>
+              <label>Colour
+                <input id="pe-tint" type="color">
+              </label>
+            </div>
+          </div>
+          <div class="pe-fields">
+            <label>Name
+              <input id="pe-name" type="text" maxlength="120" required>
+            </label>
+            <label>Category
+              <select id="pe-category" required></select>
+            </label>
+            <label id="pe-model-wrap" hidden>iPhone model for photos
+              <select id="pe-model"></select>
+              <span class="muted small">Shows this model's approved photos and colours in the shop. A photo uploaded here takes priority.</span>
+            </label>
+            <label>Short description
+              <textarea id="pe-blurb" rows="2"></textarea>
+            </label>
+            <label>Key details <span class="muted">(one per line)</span>
+              <textarea id="pe-specs" rows="3"></textarea>
+            </label>
+
+            <fieldset>
+              <legend>Options and prices</legend>
+              <p class="muted small">Add one row for each storage size or version. For a single-price product, use one row.</p>
+              <div id="pe-options"></div>
+              <button class="link" type="button" id="pe-option-add">Add another option</button>
+            </fieldset>
+
+            <fieldset>
+              <legend>Where it appears</legend>
+              <label class="check"><input id="pe-active" type="checkbox"> Visible in the shop</label>
+              <label class="check"><input id="pe-trending" type="checkbox"> Trending now, with the "Hot" badge</label>
+              <label class="check"><input id="pe-pick" type="checkbox"> Special Accessories picks</label>
+              <label class="check"><input id="pe-hero" type="checkbox"> Hero product at the top of the homepage</label>
+            </fieldset>
+            <p class="error" id="pe-error" role="alert" hidden></p>
+          </div>
+        </div>
+      </div>
+      <footer class="sheet__foot">
+        <button class="btn btn--danger-line" type="button" id="pe-delete">Delete</button>
+        <span class="spacer"></span>
+        <button class="btn btn--line" type="button" data-cancel>Cancel</button>
+        <button class="btn" id="pe-save" type="submit">Save</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Category editor -->
+  <dialog class="sheet sheet--small" id="category-dialog" aria-labelledby="ce-title">
+    <form id="category-form" novalidate>
+      <header class="sheet__head">
+        <h2 id="ce-title">Edit category</h2>
+        <button class="x" type="button" data-cancel aria-label="Close">&times;</button>
+      </header>
+      <div class="sheet__body pe-fields">
+        <label>Name
+          <input id="ce-label" type="text" maxlength="60" required>
+        </label>
+        <label>Label on product cards <span class="muted">(e.g. New, UK Used, Accessory)</span>
+          <input id="ce-tag" type="text" maxlength="30" required>
+        </label>
+        <label>Type
+          <select id="ce-kind">
+            <option value="iphone">iPhones (can be chosen in the swap estimator)</option>
+            <option value="accessory">Accessories (shown under Special Accessories)</option>
+          </select>
+        </label>
+        <label>Drawing
+          <select id="ce-art"></select>
+        </label>
+        <label class="check"><input id="ce-active" type="checkbox"> Visible in the shop</label>
+        <p class="muted small" id="ce-hidden-note">Hiding a category also hides its products from the shop.</p>
+        <p class="error" id="ce-error" role="alert" hidden></p>
+      </div>
+      <footer class="sheet__foot">
+        <button class="btn btn--danger-line" type="button" id="ce-delete">Delete</button>
+        <span class="spacer"></span>
+        <button class="btn btn--line" type="button" data-cancel>Cancel</button>
+        <button class="btn" id="ce-save" type="submit">Save</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Swap phone editor -->
+  <dialog class="sheet sheet--small" id="sm-dialog" aria-labelledby="sm-title">
+    <form id="sm-form" novalidate>
+      <header class="sheet__head">
+        <h2 id="sm-title">Edit phone and rates</h2>
+        <button class="x" type="button" data-cancel aria-label="Close">&times;</button>
+      </header>
+      <div class="sheet__body pe-fields">
+        <label>Phone name
+          <input id="sm-name" type="text" maxlength="80" placeholder="e.g. iPhone 15 Pro">
+        </label>
+        <fieldset>
+          <legend>Rate for each storage size</legend>
+          <p class="muted small">The starting value, before the customer's answers change it.</p>
+          <div id="sm-rates"></div>
+          <button class="link" type="button" id="sm-rate-add">Add another size</button>
+        </fieldset>
+        <label class="check"><input id="sm-active" type="checkbox"> Customers can choose this phone</label>
+        <p class="error" id="sm-error" role="alert" hidden></p>
+      </div>
+      <footer class="sheet__foot">
+        <button class="btn btn--danger-line" type="button" id="sm-delete">Delete</button>
+        <span class="spacer"></span>
+        <button class="btn btn--line" type="button" data-cancel>Cancel</button>
+        <button class="btn" id="sm-save" type="submit">Save</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Swap question editor -->
+  <dialog class="sheet" id="sq-dialog" aria-labelledby="sq-title">
+    <form id="sq-form" novalidate>
+      <header class="sheet__head">
+        <h2 id="sq-title">Edit question</h2>
+        <button class="x" type="button" data-cancel aria-label="Close">&times;</button>
+      </header>
+      <div class="sheet__body pe-fields">
+        <label>Question
+          <input id="sq-label" type="text" maxlength="160" placeholder="e.g. What condition is the screen in?">
+        </label>
+        <label>Help text <span class="muted">(optional)</span>
+          <input id="sq-help" type="text" maxlength="200">
+        </label>
+        <fieldset>
+          <legend>Answers and what each one does</legend>
+          <p class="muted small">Choose how each answer changes the price, then enter the rate. "Can't accept phone" stops the estimate.</p>
+          <div id="sq-answers"></div>
+          <button class="link" type="button" id="sq-answer-add">Add an answer</button>
+        </fieldset>
+        <label class="check"><input id="sq-active" type="checkbox"> Customers see this question</label>
+        <p class="error" id="sq-error" role="alert" hidden></p>
+      </div>
+      <footer class="sheet__foot">
+        <button class="btn btn--danger-line" type="button" id="sq-delete">Delete</button>
+        <span class="spacer"></span>
+        <button class="btn btn--line" type="button" data-cancel>Cancel</button>
+        <button class="btn" id="sq-save" type="submit">Save</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Add an iPhone photo -->
+  <dialog class="sheet sheet--small" id="iu-dialog" aria-labelledby="iu-title">
+    <form id="iu-form" novalidate>
+      <header class="sheet__head">
+        <h2 id="iu-title">Add photo</h2>
+        <button class="x" type="button" data-cancel aria-label="Close">&times;</button>
+      </header>
+      <div class="sheet__body pe-fields">
+        <label>Photo <span class="muted">(JPEG, PNG or WebP, up to 10MB)</span>
+          <input id="iu-file" type="file" accept="image/jpeg,image/png,image/webp">
+        </label>
+        <label>View
+          <select id="iu-type">
+            <option value="back">Back</option>
+            <option value="front">Front</option>
+            <option value="side">Side</option>
+            <option value="product">Other</option>
+          </select>
+        </label>
+        <label>Your right to use it
+          <select id="iu-rights">
+            <option value="">Choose one</option>
+            <option value="Own photo">We took this photo ourselves</option>
+            <option value="Written permission">We have written permission</option>
+            <option value="Licensed">We licensed this photo</option>
+          </select>
+        </label>
+        <label>Photographer or owner <span class="muted">(optional)</span>
+          <input id="iu-author" type="text" maxlength="120">
+        </label>
+        <label>Source link <span class="muted">(optional)</span>
+          <input id="iu-source" type="text" maxlength="300" placeholder="https://">
+        </label>
+        <p class="error" id="iu-error" role="alert" hidden></p>
+      </div>
+      <footer class="sheet__foot">
+        <span class="spacer"></span>
+        <button class="btn btn--line" type="button" data-cancel>Cancel</button>
+        <button class="btn" id="iu-save" type="submit">Add photo</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog class="sheet" id="bg-dialog" aria-labelledby="bg-title">
+    <form id="bg-form" novalidate>
+      <header class="sheet__head">
+        <h2 id="bg-title">Edit background</h2>
+        <button class="x" type="button" data-cancel aria-label="Close">&times;</button>
+      </header>
+      <div class="sheet__body bg-body">
+        <div class="bg-stage" id="bg-stage"><canvas id="bg-canvas"></canvas></div>
+        <div class="bg-tools">
+          <p class="bg-source" id="bg-source"></p>
+          <div class="bg-start" id="bg-start">
+            <button class="btn" id="bg-run" type="button">Remove background</button>
+            <p class="muted small" id="bg-first" hidden>The first time, this downloads a 176 MB tool. Your browser keeps it, so later photos only take a few seconds.</p>
+          </div>
+          <div class="bg-working" id="bg-working" role="status" hidden>
+            <p id="bg-working-text"></p>
+            <div class="bg-progress"><span id="bg-progress"></span></div>
+          </div>
+          <div class="bg-edit" id="bg-edit" hidden>
+            <fieldset>
+              <legend>Background</legend>
+              <div class="bg-seg">
+                <label><input type="radio" name="bg-fill" value="transparent" checked><span>Transparent</span></label>
+                <label><input type="radio" name="bg-fill" value="white"><span>White</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Touch up with a brush</legend>
+              <div class="bg-seg">
+                <label><input type="radio" name="bg-brush" value="off" checked><span>Off</span></label>
+                <label><input type="radio" name="bg-brush" value="erase"><span>Erase</span></label>
+                <label><input type="radio" name="bg-brush" value="restore"><span>Restore</span></label>
+              </div>
+              <label class="bg-size">Brush size <input id="bg-size" type="range" min="6" max="90" value="28"></label>
+              <div class="bg-row">
+                <button class="btn btn--line btn--small" id="bg-undo" type="button" disabled>Undo</button>
+                <button class="btn btn--line btn--small" id="bg-reset" type="button" disabled>Start again</button>
+              </div>
+            </fieldset>
+          </div>
+          <p class="error" id="bg-error" role="alert" hidden></p>
+        </div>
+      </div>
+      <footer class="sheet__foot">
+        <button class="btn btn--line" id="bg-original" type="button" hidden>Use original photo</button>
+        <span class="spacer"></span>
+        <button class="btn btn--line" type="button" data-cancel>Cancel</button>
+        <button class="btn btn--line" id="bg-save" type="button" disabled>Save</button>
+        <button class="btn" id="bg-approve" type="button" disabled>Save and approve</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Confirmations -->
+  <dialog class="confirm" id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-text"></p>
+    <div class="confirm__actions">
+      <button class="btn btn--line" type="button" id="confirm-no">Keep editing</button>
+      <button class="btn btn--danger" type="button" id="confirm-yes"></button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../js/vendor/supabase.js"></script>
+  <script src="../js/catalog.js"></script>
+  <script src="../js/art.js"></script>
+  <script src="../js/swap-engine.js"></script>
+  <script src="swap-admin.js"></script>
+  <script src="background.js"></script>
+  <script src="images-admin.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

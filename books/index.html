@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0b0e" media="(prefers-color-scheme: dark)">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Books | Nebula Technologies</title>
+  <link rel="icon" href="../assets/icons/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../assets/icons/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../admin/admin.css">
+  <link rel="stylesheet" href="../css/workspace.css">
+  <link rel="stylesheet" href="books.css">
+  <script>try { if (localStorage.getItem("nebula-admin-theme") === "dark") document.documentElement.dataset.theme = "dark"; if (localStorage.getItem("nebula-books-private") === "1") document.documentElement.dataset.private = "on"; } catch (e) {}</script>
+</head>
+<body>
+
+  <div class="boot" id="boot"><img class="logo-ink" src="../assets/logo/logo-mark.png" alt="Loading" width="72" height="69"></div>
+
+  <!-- Sign in -->
+  <main class="login" id="login-view" hidden>
+    <div class="login__knot" id="login-knot" aria-hidden="true"></div>
+    <form class="login__box" id="login-form">
+      <div class="login__head">
+        <img class="logo-ink" src="../assets/logo/logo-full.png" alt="" width="170" height="167">
+        <div>
+          <h1 class="sr">Nebula Books</h1>
+          <p class="muted small">Sign in to the shop's books</p>
+        </div>
+      </div>
+      <label>Email
+        <input id="login-email" type="email" autocomplete="username" required>
+      </label>
+      <label>Password
+        <input id="login-password" type="password" autocomplete="current-password" required>
+      </label>
+      <p class="error" id="login-error" role="alert" hidden></p>
+      <button class="btn" id="login-submit" type="submit">Sign in</button>
+    </form>
+  </main>
+
+  <div class="app" id="app-view" hidden>
+    <aside class="side">
+      <a class="side__brand" href="../index.html">
+        <img class="logo-ink" src="../assets/logo/logo-nav.png" alt="Nebula" width="151" height="36">
+        <small>Books</small>
+      </a>
+      <button type="button" class="side__search" data-action="palette">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+        <span>Search or jump to…</span><kbd class="kbd-mod">⌘K</kbd>
+      </button>
+      <nav class="side__nav" aria-label="Books">
+        <button type="button" data-view="overview" class="is-on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Overview</span><kbd>1</kbd></button>
+        <button type="button" data-view="sales"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h12v19l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span>Sales</span><kbd>2</kbd></button>
+        <button type="button" data-view="stock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/></svg><span>Stock</span><kbd>3</kbd></button>
+        <button type="button" data-view="expenses"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></svg><span>Expenses</span><kbd>4</kbd></button>
+        <button type="button" data-view="debts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/></svg><span>Debts</span><kbd>5</kbd></button>
+        <button type="button" data-view="contacts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18.5 14.5a6.5 6.5 0 013 5.5"/></svg><span>Customers</span><kbd>6</kbd></button>
+      </nav>
+      <div class="side__foot">
+        <a class="side__shop" href="../admin/index.html">Shop admin
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 16L18 6M9 6h9v9"/></svg>
+        </a>
+        <div class="side__user">
+          <span class="avatar" id="avatar" aria-hidden="true"></span>
+          <small id="who"></small>
+          <button type="button" id="privacy-toggle" aria-label="Hide figures" title="Hide figures (H)" aria-pressed="false">
+            <svg class="eye-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7z"/><circle cx="12" cy="12" r="3"/></svg>
+            <svg class="eye-shut" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18M10.6 5.2A9.8 9.8 0 0112 5c6 0 9.5 7 9.5 7a16 16 0 01-3 3.8M6.2 7.3A15.6 15.6 0 002.5 12S6 19 12 19a9.6 9.6 0 004.4-1.1M9.9 9.9a3 3 0 004.2 4.2"/></svg>
+          </button>
+          <button type="button" id="settings-btn" data-go="settings" aria-label="Settings" title="Settings">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+          </button>
+          <button type="button" id="theme-toggle" aria-label="Dark mode" title="Dark mode" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z"/></svg>
+          </button>
+          <button type="button" id="sign-out" aria-label="Sign out" title="Sign out">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 4h4a2 2 0 012 2v12a2 2 0 01-2 2h-4M10 8l-4 4 4 4M6 12h10"/></svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="notice" id="setup-notice" hidden>
+        <h2>One setup step left</h2>
+        <p class="muted">Paste <b>supabase/books.sql</b> into Supabase &gt; SQL Editor and press Run, then refresh this page.</p>
+      </div>
+
+      <!-- Overview -->
+      <section id="view-overview">
+        <header class="bar">
+          <div><p class="eyebrow" id="ov-today"></p><h1>Overview</h1></div>
+          <div class="bar__tools" id="ov-period-wrap"></div>
+        </header>
+        <div class="quick">
+          <button class="btn" type="button" data-action="new-sale">New sale</button>
+          <button class="btn btn--line" type="button" data-action="new-expense">Add expense</button>
+          <button class="btn btn--line" type="button" data-action="new-phone">Add phone to stock</button>
+          <button class="btn btn--line" type="button" data-action="new-debt">Add debt</button>
+        </div>
+        <div class="hero" id="ov-profit"></div>
+        <div class="stats" id="ov-money"></div>
+        <div class="split">
+          <div class="panel">
+            <div class="panel__head"><div><h2>Latest sales</h2></div><button class="link" type="button" data-go="sales">See all</button></div>
+            <div class="rows rows--flat" id="ov-sales"></div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><div><h2>Needs attention</h2></div></div>
+            <div class="rows rows--flat" id="ov-alerts"></div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><div><h2>Best sellers</h2><p class="muted small" id="ov-best-note"></p></div></div>
+            <div id="ov-best"></div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><div><h2>Where money went</h2><p class="muted small" id="ov-spend-note"></p></div><button class="link" type="button" data-go="expenses">See all</button></div>
+            <div id="ov-spend"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sales -->
+      <section id="view-sales" hidden>
+        <header class="bar">
+          <div><p class="eyebrow">Money in</p><h1>Sales</h1></div>
+          <button class="btn" type="button" data-action="new-sale">New sale</button>
+        </header>
+        <div class="stats" id="sales-stats"></div>
+        <div class="tools">
+          <label class="sr" for="sales-search">Search sales</label>
+          <input id="sales-search" type="search" placeholder="Search by customer, number or item">
+          <label class="sr" for="sales-status">Show</label>
+          <select id="sales-status">
+            <option value="">All sales</option>
+            <option value="unpaid">Not fully paid</option>
+            <option value="paid">Paid</option>
+            <option value="void">Voided</option>
+          </select>
+          <span id="sales-period-wrap"></span>
+        </div>
+        <div class="rows" id="sales-rows"></div>
+      </section>
+
+      <!-- Stock -->
+      <section id="view-stock" hidden>
+        <header class="bar">
+          <div><p class="eyebrow">Inventory</p><h1>Stock</h1></div>
+          <div class="bar__tools">
+            <button class="btn btn--line" type="button" data-action="new-item">Add accessory</button>
+            <button class="btn" type="button" data-action="new-phone">Add phone</button>
+          </div>
+        </header>
+        <div class="seg" role="tablist" aria-label="Kind of stock">
+          <button type="button" role="tab" data-stock-tab="phones" aria-selected="true">Phones</button>
+          <button type="button" role="tab" data-stock-tab="items" aria-selected="false">Accessories</button>
+        </div>
+        <div class="stats" id="stock-stats"></div>
+        <div class="tools" id="stock-phone-tools">
+          <label class="sr" for="stock-search">Search phones</label>
+          <input id="stock-search" type="search" placeholder="Search by model, IMEI or colour">
+          <label class="sr" for="stock-status">Show</label>
+          <select id="stock-status">
+            <option value="in_stock,reserved">Available</option>
+            <option value="in_stock">In stock</option>
+            <option value="reserved">Reserved</option>
+            <option value="sold">Sold</option>
+            <option value="written_off">Written off</option>
+          </select>
+          <label class="sr" for="stock-condition">Condition</label>
+          <select id="stock-condition"><option value="">Any condition</option></select>
+        </div>
+        <div class="tools" id="stock-item-tools" hidden>
+          <label class="sr" for="item-search">Search accessories</label>
+          <input id="item-search" type="search" placeholder="Search by name or SKU">
+          <label class="check"><input id="item-hidden" type="checkbox"> Show hidden</label>
+        </div>
+        <div class="rows" id="stock-rows"></div>
+      </section>
+
+      <!-- Expenses -->
+      <section id="view-expenses" hidden>
+        <header class="bar">
+          <div><p class="eyebrow">Money out</p><h1>Expenses</h1></div>
+          <button class="btn" type="button" data-action="new-expense">Add expense</button>
+        </header>
+        <div class="stats" id="exp-stats"></div>
+        <div class="tools">
+          <label class="sr" for="exp-search">Search expenses</label>
+          <input id="exp-search" type="search" placeholder="Search expenses">
+          <label class="sr" for="exp-category">Category</label>
+          <select id="exp-category"></select>
+          <span id="exp-period-wrap"></span>
+        </div>
+        <div class="rows" id="exp-rows"></div>
+      </section>
+
+      <!-- Debts -->
+      <section id="view-debts" hidden>
+        <header class="bar">
+          <div><p class="eyebrow">Credit</p><h1>Debts</h1></div>
+          <button class="btn" type="button" data-action="new-debt">Add debt</button>
+        </header>
+        <div class="stats" id="debt-stats"></div>
+        <div class="seg" role="tablist" aria-label="Direction">
+          <button type="button" role="tab" data-debt-tab="owed_to_me" aria-selected="true">Owed to you</button>
+          <button type="button" role="tab" data-debt-tab="i_owe" aria-selected="false">You owe</button>
+        </div>
+        <div class="tools">
+          <label class="sr" for="debt-search">Search debts</label>
+          <input id="debt-search" type="search" placeholder="Search by name or reason">
+          <label class="check"><input id="debt-settled" type="checkbox"> Show settled</label>
+        </div>
+        <div class="rows" id="debt-rows"></div>
+      </section>
+
+      <!-- Customers -->
+      <section id="view-contacts" hidden>
+        <header class="bar">
+          <div><p class="eyebrow">People</p><h1>Customers &amp; suppliers</h1></div>
+          <button class="btn" type="button" data-action="new-contact">Add person</button>
+        </header>
+        <div class="tools">
+          <label class="sr" for="contact-search">Search people</label>
+          <input id="contact-search" type="search" placeholder="Search by name, phone or email">
+          <label class="sr" for="contact-kind">Show</label>
+          <select id="contact-kind">
+            <option value="">Everyone</option>
+            <option value="customer">Customers</option>
+            <option value="supplier">Suppliers</option>
+          </select>
+          <span class="muted" id="contact-count"></span>
+        </div>
+        <div class="rows" id="contact-rows"></div>
+      </section>
+
+      <!-- Audit log -->
+      <section id="view-audit" hidden>
+        <header class="bar">
+          <div><p class="eyebrow">Security</p><h1>Audit log</h1></div>
+          <div class="bar__tools">
+            <button class="btn btn--line" type="button" data-go="settings">Back to Settings</button>
+            <button class="btn btn--line" type="button" id="audit-export">Export to spreadsheet</button>
+          </div>
+        </header>
+        <p class="muted lead">Who signed in and out, what they looked at, and every change to the books, with the time and device. Changes are recorded by the database itself, and no one can edit or delete this log.</p>
+        <div class="stats" id="audit-stats"></div>
+        <div class="tools">
+          <label class="sr" for="audit-search">Search the log</label>
+          <input id="audit-search" type="search" placeholder="Search by person, action, sale number or item">
+          <label class="sr" for="audit-kind">Show</label>
+          <select id="audit-kind">
+            <option value="">Everything</option>
+            <option value="session">Sign-ins and sign-outs</option>
+            <option value="change">Changes</option>
+            <option value="view">Pages and records viewed</option>
+            <option value="security">Security events</option>
+          </select>
+          <label class="sr" for="audit-user">Person</label>
+          <select id="audit-user"><option value="">Everyone</option></select>
+          <span id="audit-period-wrap"></span>
+        </div>
+        <div id="audit-rows"></div>
+      </section>
+
+      <!-- Settings -->
+      <section id="view-settings" hidden>
+        <header class="bar">
+          <div><p class="eyebrow">Workspace</p><h1>Settings</h1></div>
+        </header>
+        <div class="panel" id="security-panel">
+          <div class="panel__head">
+            <div><h2>Security and audit</h2><p class="muted">Every sign-in, sign-out, view and change is logged with who, when and on what device.</p></div>
+            <button class="btn" type="button" data-go="audit">Open the audit log</button>
+          </div>
+          <div class="rows rows--flat" id="security-recent"></div>
+        </div>
+        <div class="panel pool" id="pool-panel">
+          <div class="panel__head">
+            <div><h2>Account pool</h2><p class="muted">The money in the business: the capital you put in, plus every profit, minus every loss.</p></div>
+            <button class="btn btn--line" type="button" id="pool-change">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 017 0v3"/></svg>
+              Change capital
+            </button>
+          </div>
+          <div id="pool-body"></div>
+        </div>
+        <div class="panel">
+          <div class="panel__head">
+            <div><h2>What's in the books</h2><p class="muted">Everything recorded in Nebula Books so far.</p></div>
+            <button class="btn btn--line" type="button" id="set-backup">Download a backup</button>
+          </div>
+          <div class="counts" id="set-counts"></div>
+          <p class="muted small">The backup is a file with every record in it. Keep it somewhere safe before making big changes.</p>
+        </div>
+        <div class="panel panel--danger">
+          <div class="panel__head">
+            <div>
+              <h2>Reset the books</h2>
+              <p class="muted">Deletes every sale, payment, trade-in, expense, debt, phone, accessory, delivery and capital entry, and puts every figure back to zero, including the account pool. Sale numbers start again from #1. Your shop catalogue, prices, photos and logins are not touched. This can't be undone.</p>
+            </div>
+          </div>
+          <button class="btn btn--danger" type="button" id="set-reset">Reset the books…</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <datalist id="contacts-list"></datalist>
+  <datalist id="models-list"></datalist>
+  <datalist id="storage-list"><option value="64GB"></option><option value="128GB"></option><option value="256GB"></option><option value="512GB"></option><option value="1TB"></option><option value="2TB"></option></datalist>
+
+  <dialog class="confirm" id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-text"></p>
+    <div class="confirm__actions">
+      <button class="btn btn--line" type="button" id="confirm-no">Go back</button>
+      <button class="btn btn--danger" type="button" id="confirm-yes"></button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../js/vendor/supabase.js"></script>
+  <script src="../js/catalog.js"></script>
+  <script src="../js/art.js"></script>
+  <script src="core.js"></script>
+  <script src="privacy.js"></script>
+  <script src="contacts.js"></script>
+  <script src="stock.js"></script>
+  <script src="sales.js"></script>
+  <script src="expenses.js"></script>
+  <script src="debts.js"></script>
+  <script src="overview.js"></script>
+  <script src="pool.js"></script>
+  <script src="audit.js"></script>
+  <script src="settings.js"></script>
+  <script src="palette.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

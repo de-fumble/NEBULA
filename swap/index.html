@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swap Your iPhone: Instant Value Estimate | Nebula Technologies</title>
+  <meta name="description" content="Find out what your iPhone is worth in a few quick questions, then put it towards your next iPhone at Nebula Technologies.">
+  <link rel="icon" href="../assets/icons/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../assets/icons/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#fbfbfd">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/swap.css">
+</head>
+<body class="swap-page">
+  <header class="header">
+    <div class="wrap header__in">
+      <a class="brand" href="../index.html" aria-label="Nebula Technologies home">
+        <img src="../assets/logo/logo-nav.png" alt="" width="151" height="36">
+      </a>
+      <span class="spacer"></span>
+      <a class="sw-shop" href="../index.html#shop">Shop iPhones</a>
+      <a class="cart-btn" data-wa-link href="#"><span class="sw-long">Chat on&nbsp;</span>WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="sw-hero">
+      <div class="hero__knot" id="sw-knot" aria-hidden="true"></div>
+      <div class="wrap sw-hero__in">
+        <p class="eyebrow">Trade in</p>
+        <h1 id="sw-headline">What is your iPhone worth?</h1>
+        <p id="sw-intro"></p>
+      </div>
+    </section>
+
+    <div class="wrap sw-status" id="sw-status"><p class="empty">Loading the estimator…</p></div>
+
+    <!-- One question at a time. swap.js fills the stage for each step. -->
+    <div class="wrap sw-flow" id="sw-flow" hidden>
+      <div class="sw-panel">
+        <div class="sw-top">
+          <button class="sw-back" id="sw-back" type="button" hidden>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4.5L7 10l5.5 5.5"/></svg>
+            Back
+          </button>
+          <span class="sw-count" id="sw-count"></span>
+          <span class="sw-running" id="sw-running"></span>
+        </div>
+        <div class="sw-track" aria-hidden="true"><span id="sw-track-fill"></span></div>
+        <div class="sw-stage" id="sw-stage"></div>
+      </div>
+      <p class="sw-disclaimer" id="sw-disclaimer"></p>
+    </div>
+
+    <section class="wrap sw-how" aria-labelledby="sw-how-title">
+      <h2 id="sw-how-title">How swapping works</h2>
+      <ol>
+        <li><b>Get your estimate</b><span>Answer the questions above. It takes about a minute.</span></li>
+        <li><b>Send it to us</b><span>Your answers arrive on WhatsApp, so you don't have to repeat them.</span></li>
+        <li><b>Bring your phone</b><span>We inspect it, confirm the final value and put it towards your next iPhone.</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__base">
+      <span>&copy; <span id="year"></span> Nebula Technologies</span>
+      <a href="../index.html">Back to the shop</a>
+    </div>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/art.js"></script>
+  <script src="../js/swap-engine.js"></script>
+  <script src="../js/swap.js"></script>
+</body>
+</html>

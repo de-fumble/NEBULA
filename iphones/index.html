@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iPhone Models and Colours | Nebula Technologies</title>
+  <meta name="description" content="Browse every iPhone from iPhone 11 onwards and see its colours at Nebula Technologies.">
+  <link rel="icon" href="../assets/icons/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../assets/icons/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#fbfbfd">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/iphones.css">
+</head>
+<body class="ip-page">
+  <header class="header">
+    <div class="wrap header__in">
+      <a class="brand" href="../index.html" aria-label="Nebula Technologies home">
+        <img src="../assets/logo/logo-nav.png" alt="" width="151" height="36">
+      </a>
+      <span class="ip-spacer"></span>
+      <a class="ip-link" href="../index.html#shop">Shop</a>
+      <a class="ip-link" href="../swap/index.html">Swap</a>
+    </div>
+  </header>
+
+  <main class="wrap ip-main">
+    <h1>Every iPhone. <span>Every colour.</span></h1>
+    <p class="ip-status" id="ip-status" role="status">Loading…</p>
+
+    <div class="ip-browser" id="ip-browser" hidden>
+      <label class="ip-select">Model
+        <select id="ip-model"></select>
+      </label>
+      <div class="ip-stage">
+        <figure class="ip-figure">
+          <div class="ip-photo" id="ip-photo"></div>
+          <figcaption class="ip-credit" id="ip-credit"></figcaption>
+        </figure>
+        <div>
+          <p class="ip-year" id="ip-year"></p>
+          <h2 id="ip-name"></h2>
+          <p class="ip-colour-name" id="ip-colour-name" aria-live="polite"></p>
+          <div class="ip-colours" id="ip-colours" role="group" aria-label="Colours"></div>
+          <div class="ip-thumbs" id="ip-thumbs" role="group" aria-label="More photos"></div>
+          <a class="btn" href="../index.html#shop">Shop iPhones</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__base">
+      <span>&copy; <span id="year"></span> Nebula Technologies</span>
+      <span>iPhone is a trademark of Apple Inc. Photo credits appear with each photo.</span>
+    </div>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/iphones.js"></script>
+</body>
+</html>
